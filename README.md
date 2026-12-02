@@ -8,7 +8,7 @@
     <a href="https://tenanthub-admin.onrender.com"><img src="https://img.shields.io/website?url=https%3A%2F%2Ftenanthub-api.onrender.com%2Factuator%2Fhealth&label=live%20demo&up_message=online&down_message=sleeping" alt="live demo"></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-blue" alt="license"></a>
     <br>
-    <img src="https://img.shields.io/badge/Java-21%2B-orange?logo=openjdk&logoColor=white" alt="Java 21+">
+    <img src="https://img.shields.io/badge/Java-25%2B-orange?logo=openjdk&logoColor=white" alt="Java 25+">
     <img src="https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F?logo=springboot&logoColor=white" alt="Spring Boot 3.5">
     <img src="https://img.shields.io/badge/Vue-3-4FC08D?logo=vuedotjs&logoColor=white" alt="Vue 3">
     <img src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white" alt="TypeScript">
@@ -59,7 +59,7 @@ database through the `x-tenant-id` header, and each tenant can also hold several
 
 | Layer | Stack |
 | --- | --- |
-| Backend | Java 21+, Spring Boot 3.5, MyBatis-Plus, Liquibase, Redis, JWT (RSA-encrypted login) |
+| Backend | Java 25+, Spring Boot 3.5, MyBatis-Plus, Liquibase, Redis, JWT (RSA-encrypted login) |
 | API docs | springdoc OpenAPI 3 + knife4j UI (`/doc.html`) |
 | Frontends | Vue 3, TypeScript, Element Plus, Pinia, Vite |
 | Deployment | Render Blueprint (free: Render + TiDB Cloud + Redis Cloud), Docker Compose (MySQL 8, Redis 7, Nginx), systemd unit, shell script |
@@ -98,7 +98,7 @@ nginx.conf                  reverse proxy for both UIs and the API
 
 ### Prerequisites
 
-- JDK 21 or newer (builds on 21 and 25)
+- JDK 25 or newer
 - Maven 3.9+
 - MySQL 8 and Redis 7 (or Docker)
 - Node.js 18+ and pnpm for the frontends

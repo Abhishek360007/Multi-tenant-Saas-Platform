@@ -1,4 +1,4 @@
-FROM eclipse-temurin:21-jre-jammy
+FROM eclipse-temurin:25-jre-jammy
 LABEL org.opencontainers.image.title="tenanthub" \
       org.opencontainers.image.source="https://github.com/Abhishek360007/Multi-tenant-Saas-Platform" \
       org.opencontainers.image.licenses="Apache-2.0"

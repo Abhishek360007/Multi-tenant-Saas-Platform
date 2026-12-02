@@ -27,6 +27,7 @@ public class JwtConst {
 
     // Paths that skip authentication
     public static final String[] WHITE_LIST = {
+            "/",
             LOGIN_URL,
             // OTP sign-in (send + verify)
             OTP_URLS,

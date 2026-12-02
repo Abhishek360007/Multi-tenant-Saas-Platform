@@ -21,15 +21,14 @@ APP_NAME=/opt/tenanthub-server/tenanthub-service-1.0.1.jar
 
 # spring.profiles.active Active profile
 #SPRING_ENV=dev           # Development
-SPRING_ENV=pro            # Local production
-#SPRING_ENV=prod          # Production
+SPRING_ENV=prod           # Production
 #SPRING_ENV=test          # Testing
 
 # JVM Parameters
 JVM_OPTS="-Dname=$APP_NAME -server -Xms4g -Xmx4g -XX:+DisableExplicitGC -XX:+HeapDumpOnOutOfMemoryError -Dfile.encoding=UTF-8 -Duser.timezone=UTC -Djava.security.egd=file:/dev/./urandom"
 
 # JDK Path
-JAVA_HOME=/opt/jdk-17
+JAVA_HOME=/opt/jdk-25
 
 # First argument: one of start|stop|restart|status
 if [ "$1" = "" ];
@@ -47,7 +46,7 @@ function start()
 		echo "$APP_NAME is running..."
 	else
 		echo "start $APP_NAME active: $SPRING_ENV success..." &
-		nohup $JAVA_HOME/bin/java -jar $JVM_OPTS $APP_NAME --spring.profiles.active=$SPRING_ENV >/dev/null 2>&1 &
+		nohup "$JAVA_HOME/bin/java" $JVM_OPTS -jar "$APP_NAME" --spring.profiles.active="$SPRING_ENV" >/dev/null 2>&1 &
 	fi
 }
 

@@ -9,7 +9,9 @@ mvn -DskipTests package
 # -> tenanthub-service/target/tenanthub-service-1.0.1.jar
 ```
 
-Requires JDK 21 or newer.
+Requires JDK 25 or newer.
+
+The API root (`/`) returns service information and the health-check path. It does not host the web UI.
 
 ## Run with Docker
 
@@ -18,7 +20,7 @@ Use the root `docker-compose.yml` (MySQL, Redis, Nginx and the app). A standalon
 ```yaml
 services:
   tenanthub:
-    image: eclipse-temurin:21-jre-jammy
+    image: eclipse-temurin:25-jre-jammy
     container_name: tenanthub
     ports:
       - "18891:18891"

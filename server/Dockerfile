@@ -2,13 +2,13 @@
 #   docker build -t tenanthub-server ./server
 
 # ---- build ----
-FROM maven:3.9-eclipse-temurin-21 AS build
+FROM maven:3.9-eclipse-temurin-25 AS build
 WORKDIR /src
 COPY . .
 RUN mvn -B -ntp -q -DskipTests package && cp tenanthub-service/target/tenanthub-service-*.jar /app.jar
 
 # ---- run ----
-FROM eclipse-temurin:21-jre-jammy
+FROM eclipse-temurin:25-jre-jammy
 RUN useradd --system --create-home tenanthub
 USER tenanthub
 WORKDIR /home/tenanthub

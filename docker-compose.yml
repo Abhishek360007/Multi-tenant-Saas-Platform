@@ -93,7 +93,7 @@ services:
 
 
   tenanthub:
-    image: eclipse-temurin:21-jre-jammy
+    image: eclipse-temurin:25-jre-jammy
     container_name: tenanthub
     ports:
       - "18891:18891"
